@@ -1,0 +1,406 @@
+================================================================================
+                        UNDERCOVER — COMPLETE GAME RULES
+================================================================================
+
+A social deduction party game. Players receive secret words and give clues.
+One player (the Undercover) has a similar but different word and must blend in.
+Players vote to eliminate suspects. Special roles add twists and powers.
+
+================================================================================
+  1. SETUP
+================================================================================
+
+- 4–12 players
+- Choose which optional roles to include
+- Set timer duration (default 20s), word difficulty, amnesic mode
+- Roles are randomly assigned; words are randomly selected
+
+================================================================================
+  2. TEAMS
+================================================================================
+
+CIVILIAN TEAM:
+  Civilian, Joy Fool, Boomerang, Goddess of Justice, Ghost, Lovers,
+  Mr. Mime, Falafel Vendor, Revenger, Duelist A
+
+UNDERCOVER TEAM:
+  Undercover, Duelist B
+
+SOLO:
+  Mr. White Hat
+
+================================================================================
+  3. GAME FLOW (PHASES)
+================================================================================
+
+Round 1:
+  SETUP → ROLE REVEAL → GODDESS REVEAL* → MIME REVEAL* → DISCUSSION → VOTING
+  → ELIMINATION → WIN CHECK
+
+Subsequent Rounds:
+  MIME REVEAL* → DISCUSSION → VOTING → ELIMINATION → WIN CHECK
+
+  * Only shown when that role is active in the game.
+
+After WIN CHECK:
+  - If a team has won → GAME OVER
+  - Otherwise → next round begins
+
+================================================================================
+  4. PHASE DETAILS
+================================================================================
+
+ROLE REVEAL
+  Each player privately views their role and secret word by holding a button.
+  The device is passed between players. Each player has 30 seconds before
+  auto-lock. No one else sees your role.
+
+GODDESS REVEAL (Round 1 only)
+  If the Goddess of Justice is in the game, her identity is publicly announced
+  to all players before discussion begins.
+
+MIME REVEAL (Every round)
+  If Mr. Mime is enabled, a randomly selected player is publicly announced.
+  That player must use gestures only (no speaking) during this round's
+  discussion.
+
+DISCUSSION
+  Players take turns giving one-word or short clues about their word.
+  Speaking order is randomized in round 1, then rotated each round.
+  Timer runs per speaker (configurable). If Mr. Mime is active, the selected
+  player gestures instead of speaking.
+
+VOTING
+  All active players vote (one vote each). Ghost players also vote openly.
+  You cannot vote for yourself. Votes are revealed sequentially.
+
+ELIMINATION
+  The player with the most votes is eliminated. Their role is revealed.
+  Some roles trigger special powers upon elimination (see Powers section).
+
+WIN CHECK
+  The game checks win conditions (see Win Conditions section).
+  If no winner, a new round begins.
+
+================================================================================
+  5. ALL ROLES
+================================================================================
+
+CIVILIAN
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    None
+  Win:      Eliminate all Undercovers and Mr. White Hat.
+  Tip:      Watch for vague or off-topic clues.
+
+UNDERCOVER
+  Team:     Undercover
+  Word:     Undercover word (similar but different from civilian word)
+  Power:    None
+  Win:      Survive until only 2 players remain.
+  Tip:      Listen carefully and mirror others' clue style.
+
+MR. WHITE HAT
+  Team:     Solo
+  Word:     NO WORD
+  Power:    Final Guess — when eliminated, guess the civilian word.
+            If correct, win alone immediately.
+  Win:      Guess the civilian word correctly when eliminated.
+  Tip:      Stay under the radar. Listen to clues to figure out the word.
+
+JOY FOOL
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    First Blood Bonus — gain +4 points if you are the first player
+            eliminated in the game.
+  Win:      Win with Civilians. +4 bonus if eliminated first.
+  Tip:      Playing boldly early can be rewarding.
+
+THE BOOMERANG
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    Vote Redirect — the first time you receive majority votes, all
+            votes against you bounce back to the voters who cast them. You
+            survive. One-time use only.
+  Win:      Win with Civilians.
+  Tip:      Make sure everyone knows about your power — it deters votes.
+
+GODDESS OF JUSTICE
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    Persistent Tiebreaker — whenever votes are tied, you choose which
+            tied player is eliminated. This power works even after you are
+            eliminated.
+  Win:      Win with Civilians.
+  Note:     Your identity is publicly announced at the start of the game.
+  Tip:      Being known is double-edged; Undercover may target you early.
+
+THE GHOST
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    Open Voting — after elimination, you continue to vote openly
+            alongside living players every round. You cannot speak or give
+            clues, only vote.
+  Win:      Win with Civilians. Your votes keep counting.
+  Tip:      Use your continued influence wisely.
+
+LOVERS (pair role, 2 players)
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    Auto-Eliminate — if one Lover is eliminated, the other is
+            immediately eliminated too. No choice, no vote.
+  Win:      Win with Civilians. Both die together.
+  Requires: 5+ players
+  Note:     Lovers do NOT know who their partner is.
+  Tip:      Protect each other subtly. Drawing attention is dangerous.
+
+MR. MIME (round modifier)
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    Round Modifier — each round, a random active player is selected
+            to describe using gestures only (no speaking). The selected
+            player is publicly announced at the start of each round.
+  Win:      Win with Civilians.
+  Note:     Not assigned as an individual role. Only use when all players
+            can physically see each other.
+  Tip:      Being the Mime player is challenging. Use gestures creatively.
+
+FALAFEL VENDOR
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    Falafel Token — each round, choose one player to give a falafel
+            token to. The token randomly either:
+              • PROTECTS them (negates elimination if they get majority votes)
+              • SABOTAGES them (+1 extra vote added to their total)
+            The Vendor does not know which effect it will be (50/50).
+  Win:      Win with Civilians.
+  Tip:      Your token is a gamble. Use it strategically.
+
+THE REVENGER
+  Team:     Civilian
+  Word:     Civilian word
+  Power:    Revenge — when eliminated, immediately choose one other active
+            player to take down with you. No vote required. One-time use.
+  Win:      Win with Civilians.
+  Requires: 5+ players
+  Tip:      If you suspect the Undercover, your elimination could help.
+
+THE DUELISTS (pair role, 2 players)
+  Team:     Split — Duelist A is Civilian team, Duelist B is Undercover team
+  Word:     Duelist A gets civilian word, Duelist B gets undercover word
+  Power:    Points Duel — the first Duelist eliminated loses 2 points.
+            The other Duelist gains 2 points.
+  Win:      Each Duelist wins with their assigned team.
+  Requires: 5+ players
+  Note:     Duelists do NOT know who their rival is.
+  Tip:      You don't know who your rival is. Just play to survive.
+
+================================================================================
+  6. WIN CONDITIONS (checked in this order)
+================================================================================
+
+1. MR. WHITE HAT SOLO WIN
+   Trigger: White Hat is eliminated and correctly guesses the civilian word.
+   Result:  White Hat wins alone. Game ends immediately.
+
+2. UNDERCOVER WIN
+   Trigger: 2 or fewer active players remain AND at least 1 Undercover is
+            still alive.
+   Result:  All Undercover team players win (Undercover + Duelist B).
+
+3. CIVILIAN WIN
+   Trigger: All Undercovers AND all Mr. White Hats have been eliminated.
+   Result:  All remaining active players win (Civilian team).
+
+4. GAME CONTINUES
+   If none of the above conditions are met, a new round begins.
+
+================================================================================
+  7. VOTING MECHANICS
+================================================================================
+
+WHO VOTES:
+  All active (non-eliminated) players + all Ghost players.
+  You cannot vote for yourself.
+  Ghost votes count the same as living player votes.
+
+MAJORITY:
+  The player with the most votes is eliminated.
+
+TIE HANDLING:
+  If votes are tied:
+    • If Goddess of Justice is active (alive or dead):
+        → Goddess chooses which tied player is eliminated.
+    • If no Goddess (first tie):
+        → Revote. Players discuss and vote again.
+    • If no Goddess (second consecutive tie):
+        → No one is eliminated this round.
+
+FALAFEL EFFECTS ON VOTES:
+  • Sabotage: +1 vote added to the target's total before tallying.
+  • Protect:  If the target has majority votes, elimination is negated.
+              No one is eliminated; round continues.
+
+BOOMERANG REDIRECT:
+  If the Boomerang player receives majority votes (first time only):
+    1. All votes against Boomerang are redirected to the voters who cast them.
+    2. Retally with redirected votes.
+    3. New majority → that player is eliminated instead.
+    4. New tie → goes to normal tie resolution.
+    5. Boomerang survives. Power is spent (one-time use).
+
+================================================================================
+  8. ELIMINATION POWERS (triggered upon elimination)
+================================================================================
+
+The following powers trigger automatically when a player is eliminated:
+
+MR. WHITE HAT → FINAL GUESS
+  White Hat gets one chance to type the civilian word.
+  Correct: White Hat wins alone. Game ends.
+  Incorrect: Game continues normally.
+
+THE REVENGER → REVENGE
+  Revenger chooses one active player to eliminate with them.
+  No vote required. Selected player is immediately eliminated.
+  One-time use only.
+
+LOVERS → AUTO-ELIMINATE PARTNER
+  When one Lover is eliminated, their partner is immediately and
+  automatically eliminated too. No choice, no vote.
+
+JOY FOOL → BONUS POINTS
+  If Joy Fool is the first player eliminated in the game: +4 points.
+
+THE GHOST → BECOMES GHOST VOTER
+  Ghost is added to the ghost voter list. They continue voting openly
+  each round but cannot speak during discussions.
+
+THE DUELISTS → POINTS AWARDED
+  First Duelist eliminated: -2 points.
+  Other Duelist (if still alive): +2 points.
+
+GODDESS OF JUSTICE → POWER PERSISTS
+  Goddess retains tiebreaking power even after elimination.
+  She can still decide tied votes from beyond the grave.
+
+================================================================================
+  9. SPEAKING ORDER
+================================================================================
+
+Round 1:  All players are shuffled into a random order.
+Round 2+: Previous order is rotated (first speaker moves to last).
+          Eliminated players are removed from the order.
+
+Each player speaks once per round, in order.
+If Mr. Mime is active, the randomly selected player gestures instead.
+
+================================================================================
+  10. ROLE ASSIGNMENT
+================================================================================
+
+1. Determine slots:
+   - Undercover: 1+ (configurable, max = floor(players/2) - 1)
+   - Pair roles (if enabled): Lovers (2 slots), Duelists (2 slots)
+   - Single optional roles (if enabled): White Hat, Joy Fool, Boomerang,
+     Goddess, Ghost, Revenger, Falafel Vendor
+   - Mr. Mime: NOT assigned as a role (it's a round modifier)
+   - Remaining slots: filled with Civilians
+
+2. Shuffle players and role slots independently.
+3. Zip them together randomly.
+4. Link pair role partners.
+
+Minimum 2 civilians recommended. Warning shown if fewer.
+
+================================================================================
+  11. WORD ASSIGNMENT
+================================================================================
+
+- A word pair is selected: one civilian word, one undercover word.
+- Civilian team members receive the civilian word.
+- Undercover team members (Undercover, Duelist B) receive the undercover word.
+- Mr. White Hat receives NO word.
+- Word pairs are tracked to avoid repetition across games.
+- Difficulty levels: Easy (1), Medium (2), Hard (3), or Mixed.
+
+================================================================================
+  12. SPECIAL MECHANICS
+================================================================================
+
+AMNESIC MODE
+  When enabled, players can peek at their word during discussion rounds
+  via a "MY WORD" button. Requires passing the device and hold-to-reveal.
+  Auto-closes after 5 seconds.
+
+FALAFEL TOKEN FLOW
+  Each round (if Falafel Vendor is alive):
+  1. Before discussion, Vendor secretly chooses a target player.
+  2. Effect is randomly determined (50% protect, 50% sabotage).
+  3. Effect is applied during vote tallying.
+  4. Effect is revealed during vote reveal.
+
+POINTS SYSTEM
+  Points are tracked for:
+  - Joy Fool: +4 if first eliminated
+  - Duelists: -2 for first eliminated, +2 for the other
+  Points are displayed on the Game Over screen leaderboard.
+
+GAME PERSISTENCE
+  Game state is saved to localStorage. Players can continue a game
+  after closing the browser via the "CONTINUE" button on the home screen.
+
+================================================================================
+  13. GAME FLOW DIAGRAM
+================================================================================
+
+  START
+    │
+    ▼
+  SETUP (add players, pick roles, configure settings)
+    │
+    ▼
+  ROLE REVEAL (each player privately sees their role + word)
+    │
+    ▼
+  GODDESS REVEAL* (public announcement of Goddess identity)
+    │
+    ▼
+  ┌──────────────────────────────────────────────────────┐
+  │ ROUND LOOP                                           │
+  │                                                      │
+  │  MIME REVEAL* (announce gesture-only player)          │
+  │    │                                                  │
+  │    ▼                                                  │
+  │  FALAFEL TOKEN* (Vendor picks target)                 │
+  │    │                                                  │
+  │    ▼                                                  │
+  │  DISCUSSION (players give clues in speaking order)    │
+  │    │                                                  │
+  │    ▼                                                  │
+  │  VOTING (all players + ghosts vote)                   │
+  │    │                                                  │
+  │    ├─ TIE + Goddess → GODDESS DECIDES                 │
+  │    ├─ TIE + no Goddess (1st) → REVOTE                 │
+  │    ├─ TIE + no Goddess (2nd) → NO ELIMINATION         │
+  │    ├─ PROTECTED (Falafel) → NO ELIMINATION            │
+  │    ├─ BOOMERANG triggered → REDIRECT VOTES            │
+  │    └─ MAJORITY → ELIMINATION                          │
+  │         │                                             │
+  │         ├─ White Hat → FINAL GUESS                    │
+  │         ├─ Revenger → REVENGE PICK                    │
+  │         ├─ Lover → AUTO-ELIMINATE PARTNER             │
+  │         └─ Other → continue                           │
+  │              │                                        │
+  │              ▼                                        │
+  │         WIN CHECK                                     │
+  │           ├─ Winner found → GAME OVER                 │
+  │           └─ No winner → NEXT ROUND ──────────┐       │
+  │                                               │       │
+  └───────────────────────────────────────────────┘       │
+                                                          │
+  GAME OVER (display winners, stats, points leaderboard)  │
+
+  * = only shown when that role/feature is active
+
+================================================================================

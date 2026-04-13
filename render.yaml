@@ -1,0 +1,33 @@
+services:
+  # Express server — game logic API
+  - type: web
+    name: undercover-server
+    runtime: node
+    plan: free
+    rootDir: server
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: FIREBASE_DATABASE_URL
+        value: https://undercover-game-198dc-default-rtdb.asia-southeast1.firebasedatabase.app
+      - key: FIREBASE_SERVICE_ACCOUNT
+        sync: false  # Set manually in Render dashboard (contains secret key)
+
+  # Frontend — static site
+  - type: web
+    name: undercover-game
+    runtime: static
+    plan: free
+    buildCommand: npm install && npx vite build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_SERVER_URL
+        sync: false  # Set in Render dashboard — points to the undercover-server URL
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

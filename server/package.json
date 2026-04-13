@@ -1,0 +1,18 @@
+{
+  "name": "undercover-server",
+  "version": "1.0.0",
+  "description": "Express server for Undercover game — server-authoritative game logic",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "firebase-admin": "^12.0.0"
+  }
+}

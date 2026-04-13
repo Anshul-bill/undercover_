@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "rooms": {
+      "$roomCode": {
+        "meta": { ".read": true, ".write": true },
+        "players": { ".read": true, ".write": true },
+        "gameState": { ".read": true, ".write": true },
+        "settings": { ".read": true, ".write": true },
+        "actions": { ".read": true, ".write": true },
+        "private": {
+          "$uid": {
+            ".read": "$uid === auth.uid || data.parent().parent().child('meta/hostUid').val() === auth.uid",
+            ".write": "data.parent().parent().child('meta/hostUid').val() === auth.uid || $uid === auth.uid"
+          }
+        },
+        "serverState": {
+          ".read": false,
+          ".write": false
+        }
+      }
+    }
+  }
+}
